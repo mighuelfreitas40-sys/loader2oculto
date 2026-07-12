@@ -1,9 +1,7 @@
--- NovoaprendizObsfuscator
-local LINK_API = "https://localhost:8080/api/public/script?key="
-local ID_SECRETO = "LIG4yVlGB1uk2uWUo5h6hnnNmVb3JsRI"
+local LINK_API = "https://loaderapi-ehbq.onrender.com/api/script"
 
 local sucesso, codigoRetornado = pcall(function()
-    return game:HttpGet(LINK_API .. ID_SECRETO)
+    return game:HttpGet(LINK_API)
 end)
 
 if sucesso and codigoRetornado then
