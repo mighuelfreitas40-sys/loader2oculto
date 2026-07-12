@@ -1,5 +1,5 @@
 -- NovoaprendizObsfuscator
-local LINK_API = "https://lua-sparkle-loader.lovable.app/api/public/script?key="
+local LINK_API = "https://localhost:8080/api/public/script?key="
 local ID_SECRETO = "LIG4yVlGB1uk2uWUo5h6hnnNmVb3JsRI"
 
 local sucesso, codigoRetornado = pcall(function()
